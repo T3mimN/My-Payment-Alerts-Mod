@@ -148,7 +148,8 @@ public class PaymentAlertsMod implements ClientModInitializer {
 
     private static void playSound(SoundEvent ev, float pitch, float volume) {
         if (!soundOn) return;
-        MinecraftClient.getInstance().getSoundManager().play(PositionedSoundInstance.master(ev, pitch, volume));
+                MinecraftClient mc = MinecraftClient.getInstance();
+        if (mc.player != null) mc.player.playSound(ev, volume, pitch);
     }
 
     private static void trigger(String name, double amount) {
