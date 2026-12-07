@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "paymentalerts",
+  "version": "${version}",
+  "name": "Payment Alerts",
+  "description": "Insane animated alerts when you get paid on DonutSMP. Bigger payment = crazier show.",
+  "authors": ["T3mimN"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.t3mimn.paymentalerts.PaymentAlertsMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
